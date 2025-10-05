@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px;
+  border-bottom: 1px solid #eee;
+}
+h1{
+  color: #c2006c;
+  font-size: medium;
+}
+
+.logo img {
+  width: 140px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  font-size:12px;
+}
+
+.nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav a.active {
+  color: #e4007c;
+  font-weight: 600;
+}
+
+.profile span {
+  margin: 0 6px;
+  font-size: 15px;
+}
+
+/* Banner */
+.banner {
+  background-color: #ffe5ef;
+  padding: 40px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.banner .panda {
+  width: 200px;
+}
+
+.banner .text h1 {
+  font-size: 42px;
+  color: #e4007c;
+  font-weight: 700;
+}
+
+.banner .text span {
+  color: #e4007c;
+}
+
+.banner .text p {
+  font-size: 22px;
+  margin-top: 5px;
+  color: #333;
+}
+
+.banner .text .code {
+  color: #444;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.banner button {
+  background-color: #e4007c;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.banner button:hover {
+  background-color: #c2006c;
+}
+
+/* Search Bar */
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin: 25px 0;
+}
+
+.search-section input {
+  width: 60%;
+  padding: 12px 18px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+/* Main */
+.main {
+  display: flex;
+  padding: 0 80px 60px;
+  gap: 40px;
+}
+
+/* Filters */
+.filters {
+  width: 220px;
+  border-right: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.filters h3 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* Offers */
+.offers {
+  flex: 1;
+}
+
+.offer-card {
+  background-color: #ffe5ef;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.offer-card h2 {
+  color: #e4007c;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.offer-card p {
+  color: #333;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.offer-card .images {
+  display: flex;
+  gap: 15px;
+}
+
+.offer-card .images img {
+  width: 20%;
+  border-radius: 12px;
+  height: 140px;
+  object-fit: cover;
+}
+/* --- Foodpanda-style card layout --- */
+.food-section {
+  padding: 40px;
+  background: #fafafa;
+  display: flex;
+  justify-content: center;
+}
+
+.card-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: nowrap;     
+  overflow-x: auto;     
+  scroll-behavior: smooth;
+}
+
+
+.food-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Discount Tag */
+.discount {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff0066;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.food-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* Text details */
+.details {
+  padding: 12px 15px;
+}
+
+.details h3 {
+  font-size: 18px;
+  margin: 5px 0;
+  font-weight: 600;
+  color: #222;
+}
+
+.details .rating {
+  color: #f39c12;
+  font-size: 14px;
+}
+
+.details .type, .details .info {
+  color: #777;
+  font-size: 14px;
+}
+
+.details .info {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #666;
+}
+h1{
+  font-size: larger;
+}
+h1 p{
+ color: #666; 
+}
+footer{
+  background-color: palevioletred;
+  font-size: small;
+}
